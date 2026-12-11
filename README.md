@@ -1,7 +1,7 @@
 # RobotCrab
 🦀 3D-Printed Quadruped Crab Robot
 
-A 3D-printed quadruped ("crab") walking robot powered by micro-servos.
+A 3D-printed quadruped ("crab") walking robot powered by micro-servos, made at an AROC event. 
 
 https://github.com/user-attachments/assets/3a31aa29-e53a-4552-b62c-e5a04bc4c16d
 
@@ -9,7 +9,6 @@ https://github.com/user-attachments/assets/3a31aa29-e53a-4552-b62c-e5a04bc4c16d
 This robot features a compact, custom-designed 3D-printed chassis with 4 articulated legs. Each leg utilizes multiple degrees of freedom driven by standard micro-servos to achieve and crab-like lateral movement.
 
 ## 🛠️ Hardware 
-To build this robot, you will need the following components:
 
 | Component | Quantity | Notes |
 | :--- | :---: | :--- |
